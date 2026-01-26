@@ -1,0 +1,13 @@
+ST001, John Doe, Computer Science, 85
+ST002, Jane Smith, Mathematics, 92
+ST003, Bob Johnson, Physics, 62
+ST004, Alice Brown, Chemistry, 45
+ST005, Charlie Davis, Biology, 78
+ST006, Eva White, History, 88
+ST007, Frank Miller, Literature, 30
+ST008, Grace Wilson, Art, 70
+ST009, Henry Moore, Music, 55
+ST010, Ivy Taylor, Economics, 95
+ST011, Jack Anderson, Psychology, -5
+ST012, Invalid Format Example
+ST013, Kelly Thomas, Sociology, NotANumber
